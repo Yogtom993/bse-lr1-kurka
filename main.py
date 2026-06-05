@@ -44,6 +44,14 @@ def is_even(number):
     return number % 2 == 0
 
 
+# AI-асистент: функція, яка повертає найбільше число зі списку
+def find_max_number(numbers):
+    """Повертає найбільше число зі списку."""
+    if not numbers:
+        return None
+    return max(numbers)
+
+
 def main():
     """Головна функція програми."""
     show_project_info()
@@ -60,9 +68,14 @@ def main():
     print(f"Назва: {task_name}")
     print(f"Коректна назва: {is_valid_task_name(task_name)}")
 
-    print("\nПеревірка AI-згенерованої функції:")
+    print("\nПеревірка парності числа:")
     number = 8
     print(f"Число {number} парне: {is_even(number)}")
+
+    print("\nПеревірка AI-згенерованої функції:")
+    numbers = [4, 12, 7, 25, 3]
+    print(f"Список чисел: {numbers}")
+    print(f"Найбільше число: {find_max_number(numbers)}")
 
 
 if __name__ == "__main__":
